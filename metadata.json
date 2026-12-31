@@ -1,0 +1,6 @@
+{
+  "name": "Hamsika Tours & Travels",
+  "description": "Curated Thailand, Bali, and Vietnam tour packages, customized itineraries, flight and hotel bookings, group and corporate tours, forex exchange, and 24/7 WhatsApp support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
